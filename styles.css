@@ -466,6 +466,13 @@ section {
     margin-bottom: 1rem;
 }
 
+.event-listing a {
+    color: var(--accent);
+}
+.event-listing a:hover {
+    color: var(--gold-dark);
+}
+
 /* ===== CTA SECTION ===== */
 .cta-section {
     background: linear-gradient(180deg, var(--bg) 0%, rgba(212, 175, 55, 0.03) 50%, var(--bg) 100%);
