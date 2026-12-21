@@ -97,6 +97,7 @@ body::before {
     letter-spacing: 0.2em;
     transition: color 0.4s ease;
     position: relative;
+    white-space: nowrap;
 }
 
 .nav-links a::after {
@@ -144,6 +145,33 @@ body::before {
 .nav-cta:hover {
     background: var(--accent);
     color: var(--bg) !important;
+}
+
+@media (max-width: 1400px) {
+    .navbar {
+        padding-left: 3%;
+        padding-right: 3%;
+    }
+    .nav-links {
+        gap: 1.5rem;
+    }
+    .nav-logo {
+        font-size: 1.5rem;
+    }
+}
+
+@media (max-width: 1120px) and (min-width: 769px) {
+    .nav-links {
+        gap: 1rem;
+    }
+    .nav-links a {
+        font-size: 0.62rem;
+        letter-spacing: 0.14em;
+    }
+    .nav-cta {
+        padding: 0.6rem 1.1rem;
+        font-size: 0.6rem !important;
+    }
 }
 
 .hamburger {
