@@ -20,8 +20,8 @@
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;0,700;1,300;1,400&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
-    <link rel="preload" href="styles.css?v=6" as="style">
-    <link rel="stylesheet" href="styles.css?v=6">
+    <link rel="preload" href="styles.css?v=7" as="style">
+    <link rel="stylesheet" href="styles.css?v=7">
     <script type="application/ld+json">
 [
   {
@@ -84,7 +84,7 @@
         <ul class="nav-links" id="navLinks">
             <li><a href="index.html">Home</a></li>
             <li><a href="events.html">Events</a></li>
-            <li><a href="future-events.html">Future Events</a></li>
+            <li><a href="future-events.html" class="active">Future Events</a></li>
             <li><a href="past-events.html">Past Events</a></li>
             <li><a href="about.html">About</a></li>
             <li><a href="what-to-expect.html">What to Expect</a></li>
@@ -97,27 +97,37 @@
         </div>
     </nav>
 
-    <section class="page-hero">
-        <div class="page-hero-content">
-            <h1>The Nyte Life on Long Island:<br><span class="gold">Vol. 3</span></h1>
-            <p>Be My Kinky Valentine</p>
+    <main class="event-page">
+    <section class="event-hero">
+        <div class="event-hero-inner">
+            <div class="event-hero-copy">
+                <nav class="event-crumbs" aria-label="Breadcrumb"><a href="future-events.html">Future Events</a><span class="crumb-sep">/</span><span>2027 Season</span></nav>
+                <h1><span class="event-issue">The Nyte Life on Long Island: Vol. 3</span><span class="event-title">Be My Kinky Valentine</span></h1>
+
+                <div class="event-hero-meta">
+                    <p class="event-when"><span class="event-date">Friday, February 12, 2027</span> <span class="sep">·</span> <span class="event-time">9:00 PM – 3:00 AM</span></p>
+                    <p class="event-where">L.I.C.K. Manor HQ <span class="sep">·</span> Melville, NY</p>
+                    <p class="event-hero-host">Hosted by <strong>Mr. Nyte</strong></p>
+                </div>
+                <div class="event-hero-actions"><a class="event-btn-ghost" href="what-to-expect.html">What to Expect</a></div>
+            </div>
+            <figure class="event-hero-art" aria-hidden="true">
+                <img src="assets/hero-bg.webp" width="1600" height="2133" alt="">
+            </figure>
         </div>
     </section>
 
-    <section>
-        <div class="event-listing featured fade-in" style="text-align:center;">
-            <p style="text-align:center;font-size:1.05rem;font-weight:700;letter-spacing:0.18em;text-transform:uppercase;color:var(--accent);margin-bottom:0.75rem;">Be My Kinky Valentine</p>
-            <p class="event-date" style="font-size:1.1rem;">Friday, February 12, 2027 &middot; 9:00 PM &ndash; 3:00 AM</p>
-            <p class="event-host" style="text-align:center;">Hosted by Mr. Nyte</p>
-        </div>
-        <div class="event-listing fade-in">
-            <p style="color: var(--text); font-size: 1.05rem;">The Be My Kinky Valentine edition of The Nyte Life on Long Island. A night of sex, kink and fantasy with kink games, kink performances, a cuddle room, ice breakers and 420 friendly space.</p>
-            <p><strong style="color: var(--accent);">Doors close at 12:00 AM.</strong> Melville, NY. Address upon RSVP only. 25 and over. Consent is mandatory.</p>
+    <section class="event-body" id="story">
+        <div class="event-layout">
+            <article class="event-story"><div class="event-intro"><p style="color: var(--text); font-size: 1.05rem;">The Be My Kinky Valentine edition of The Nyte Life on Long Island. A night of sex, kink and fantasy with kink games, kink performances, a cuddle room, ice breakers and 420 friendly space.</p>
+            <p class="event-callout"><strong style="color: var(--accent);">Doors close at 12:00 AM.</strong> Melville, NY. Address upon RSVP only. 25 and over. Consent is mandatory.</p>
             <p><strong style="color: var(--accent);">What to expect:</strong> kink games and kink performances through the night, a cuddle room, ice breakers, 420 friendly space, snacks and drinks, full security on site.</p>
-            <p style="text-align:center;color:var(--text-muted);margin-top:2rem;">RSVP details will be posted here and on FetLife closer to the night.</p>
-            <p style="margin-top:2rem;text-align:center;"><a href="future-events.html" style="color: var(--accent);">&larr; Future Events</a></p>
+            </div></article>
+            <aside class="event-rail"><div class="event-rail-sticky"><div class="event-rail-card"><p class="event-rail-kicker">RSVP</p><p class="event-rail-copy">RSVP details will be posted here and on FetLife closer to the night.</p><a class="event-rail-link" href="https://fetlife.com/Mr-Nyte" target="_blank" rel="noopener">Mr-Nyte on FetLife</a><p class="event-rail-contact"><span>Text</span><a href="tel:3474609099">347-460-9099</a></p></div></div></aside>
         </div>
+        <nav class="event-sequence" aria-label="Event series"><a class="event-seq-prev" href="vol-2.html"><span>Previous</span><strong>Vol. 2</strong></a><a class="event-seq-home" href="future-events.html"><span>Series</span><strong>All Future Events</strong></a><a class="event-seq-next" href="vol-4.html"><span>Next</span><strong>Vol. 4</strong></a></nav>
     </section>
+</main>
     <!-- FOOTER -->
     <footer>
         <div class="footer-grid">

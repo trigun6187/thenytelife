@@ -20,8 +20,8 @@
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;0,700;1,300;1,400&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
-    <link rel="preload" href="styles.css?v=6" as="style">
-    <link rel="stylesheet" href="styles.css?v=6">
+    <link rel="preload" href="styles.css?v=7" as="style">
+    <link rel="stylesheet" href="styles.css?v=7">
     <script type="application/ld+json">
 [
   {
@@ -85,7 +85,7 @@
             <li><a href="index.html">Home</a></li>
             <li><a href="events.html">Events</a></li>
             <li><a href="future-events.html">Future Events</a></li>
-            <li><a href="past-events.html">Past Events</a></li>
+            <li><a href="past-events.html" class="active">Past Events</a></li>
             <li><a href="about.html">About</a></li>
             <li><a href="what-to-expect.html">What to Expect</a></li>
             <li><a href="join.html" class="nav-cta">Join Now</a></li>
@@ -97,32 +97,42 @@
         </div>
     </nav>
 
-    <section class="page-hero">
-        <div class="page-hero-content">
-            <h1>Episode 3<br><span class="gold">Hawaiian Kinks, Drinks &amp; 420</span></h1>
-            <p>A night from The Nyte Life 2026 season.</p>
+    <main class="event-page">
+    <section class="event-hero">
+        <div class="event-hero-inner">
+            <div class="event-hero-copy">
+                <nav class="event-crumbs" aria-label="Breadcrumb"><a href="past-events.html">Past Events</a><span class="crumb-sep">/</span><span>2026 Archive</span></nav>
+                <h1><span class="event-issue">Episode 3</span><span class="event-title">Hawaiian Kinks, Drinks &amp; 420</span></h1>
+                <p class="event-deck is-season">A night from The Nyte Life 2026 season.</p>
+                <div class="event-hero-meta">
+                    <p class="event-when"><span class="event-date">Friday, August 28, 2026</span> <span class="sep">·</span> <span class="event-time">9:00 PM – 3:00 AM</span></p>
+                    <p class="event-where">L.I.C.K. Manor HQ <span class="sep">·</span> Melville, NY</p>
+                    <p class="event-hero-host">Hosted by <strong>Mr. Nyte</strong></p>
+                </div>
+                <div class="event-hero-actions"><span class="event-status">This night has passed</span><a class="event-btn-ghost" href="what-to-expect.html">What to Expect</a></div>
+            </div>
+            <figure class="event-hero-art" aria-hidden="true">
+                <img src="assets/hero-bg.webp" width="1600" height="2133" alt="">
+            </figure>
         </div>
     </section>
 
-    <section>
-        <div class="event-listing featured fade-in">
-            <p class="event-date" style="font-size:1.1rem;">Friday, August 28, 2026 &middot; 9:00 PM &ndash; 3:00 AM</p>
-            <p class="event-host">Hosted by Mr. Nyte &middot; L.I.C.K. Manor HQ, Melville, NY</p>
-            <div class="event-full">
-                <p>Hawaiian Kinks, Drinks &amp; 420 was the end-of-summer Hawaiian night at L.I.C.K. Manor HQ in Melville on Friday, August 28, 2026. Hawaiian shirts for the guys, Hawaiian outfits, bikinis and flowers for the ladies, and leis for everybody, with the night running on island music, tiki torches and a backyard made for 420.</p>
-                <p><strong class="label">What was waiting for you</strong></p>
-<ul>
+    <section class="event-body" id="story">
+        <div class="event-layout">
+            <article class="event-story"><div class="event-intro"><p>Hawaiian Kinks, Drinks &amp; 420 was the end-of-summer Hawaiian night at L.I.C.K. Manor HQ in Melville on Friday, August 28, 2026. Hawaiian shirts for the guys, Hawaiian outfits, bikinis and flowers for the ladies, and leis for everybody, with the night running on island music, tiki torches and a backyard made for 420.</p>
+                </div><section class="event-section event-section--amenities"><h2 class="event-section-title">What was waiting for you</h2><ul class="event-amenities">
                     <li>Hawaiian music</li>
                     <li>Raffles for single guys, single ladies and couples</li>
                     <li>Tarot readings</li>
                     <li>420 friendly backyard</li>
                     <li>Tiki torches and Hawaiian decorations</li>
                 </ul>
-            </div>
-            <p><strong style="color: var(--accent);">FetLife event:</strong><br><a href="https://fetlife.com/events/2026/08/28/hawaiian-kinks-drinks-420-qidnea" target="_blank" rel="noopener">https://fetlife.com/events/2026/08/28/hawaiian-kinks-drinks-420-qidnea</a></p>
-            <p style="margin-top:2rem;"><a href="past-events.html" style="color: var(--accent);">&larr; The Nyte Life 2026 Past Events</a></p>
+            </section></article>
+            <aside class="event-rail"><div class="event-rail-sticky"><div class="event-rail-card"><p class="event-rail-kicker">FetLife Event</p><p class="event-rail-title">This night has passed.</p><a class="event-rail-link" href="https://fetlife.com/events/2026/08/28/hawaiian-kinks-drinks-420-qidnea" target="_blank" rel="noopener">View on FetLife</a></div></div></aside>
         </div>
+        <nav class="event-sequence" aria-label="Event series"><a class="event-seq-prev" href="episode-2-50-shades-of-dark-part-2.html"><span>Previous</span><strong>Episode 2: 50 Shades of Dark Part 2</strong></a><a class="event-seq-home" href="past-events.html"><span>Series</span><strong>All Past Events</strong></a><a class="event-seq-next" href="episode-4-the-black-and-white-party.html"><span>Next</span><strong>Episode 4: The Black &amp; White Party</strong></a></nav>
     </section>
+</main>
     <!-- FOOTER -->
     <footer>
         <div class="footer-grid">
