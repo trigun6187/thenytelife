@@ -1238,7 +1238,7 @@ footer {
     color: var(--bg) !important;
 }
 
-.event-signature {
+.event-story .event-signature {
     margin: 2.6rem 0 0;
     font-family: 'Cormorant Garamond', serif;
     font-size: 1.2rem;
@@ -1266,6 +1266,7 @@ footer {
 
 .event-rail {
     min-width: 0;
+    align-self: stretch;
 }
 
 .event-rail-sticky {
